@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Valentina ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="kisses" class="hidden"></div>
+
+  <!-- Valentine Question -->
+  <div id="question" class="card">
+  <h1>Jel me Volis? 💖</h1>
+
+  <button onclick="showPresents()">DA 💕</button>
+
+  <button class="no-btn" onclick="showNo()">NE 😿</button>
+</div>
+
+<div id="no-screen" class="card hidden">
+  <h2>😾 Oces Batine?</h2>
+  <img src="images/angry-cat.gif" alt="Angry cat">
+  <p>Pogresan odgovor. Pokusaj te ponovo.</p>
+
+  <button onclick="tryAgain()">Pokusaj ponovo 🔄</button>
+</div>
+
+
+  <!-- Presents -->
+  <div id="presents" class="card hidden">
+    <h2>izaberi poklon 🎁</h2>
+    <div class="gifts">
+      <div class="gift" onclick="showSurprise(1)">🎁</div>
+      <div class="gift" onclick="showSecondPresent()">🎁</div>
+      <div class="gift" onclick="showMessage()">🎁</div>
+    </div>
+  </div>
+<div id="second-present" class="card hidden">
+ <h2>Za svaku pesmu postoji razlog… 💌</h2>
+<p>Klikni svaku i saznaj šta osećam.</p>
+
+  <div class="song-buttons">
+    <button onclick="playSnippet(0)">Pesma 1</button>
+   
+    <button onclick="playSnippet(1)">Pesma 2</button>
+   
+
+    <button onclick="playSnippet(2)">Pesma 3</button>
+   
+
+    <button onclick="playSnippet(3)">Pesma 4</button>
+    
+
+    <button onclick="playSnippet(4)">Pesma 5</button>
+  </div>
+
+  <button onclick="backToPresents()">← Back to presents</button>
+
+
+  <!-- Audio elements -->
+  <audio id="song0" src="audio/song1.mp3"></audio>
+  <audio id="song1" src="audio/song2.mp3"></audio>
+  <audio id="song2" src="audio/song3.mp3"></audio>
+  <audio id="song3" src="audio/song4.mp3"></audio>
+  <audio id="song4" src="audio/song5.mp3"></audio>
+</div>
+
+  <div id="surprise" class="card hidden">
+  <h2>Surprise 🌹</h2>
+  <p id="surprise-text"></p>
+  <img id="surprise-img" src="" alt="Flowers">
+
+  <button onclick="backToPresents()">← Vrati se na poklone</button>
+
+</div>
+
+ 
+  <div id="love-message" class="message-screen hidden">
+  <div class="message-content">
+    <h1>💖</h1>
+    <p>
+      <!-- ✨ WRITE YOUR BIG MESSAGE HERE ✨ -->
+      Nemoj ovo nikad da zaboravis.
+Ja te volim, volim te svakim danom sve vise.
+I znam da je lako voleti nekoga dok je sve savrseno, ali sam spreman da te volim i kad vremena postanu teska. Volecu te u tvojim najslabijim momentima, pa do onih najjacih. Zahvaljujem Bogu sto mi je poslao tebe da mi pokazes ljubav, paznju, iskrenost i postovanje kao sto i jesi, i nacin na koji me ti volis govori mi sve.
+Najiskrenije ti mogu reci da do sada nikoga nisam voleo ovako kako volim tebe. Konstantno si mi u glavi, samo o tebi razmisljam i nisam mogao da trazim bolju osobu da mi dodje u zivot. Mislim da si ti bas ono sto mi je falilo u zivotu i da je Bog to video i odlucio da nas spoji, a ono sto Bog spoji se ne razdvaja.
+Mozda sam zakasnio da ti budem prva ljubav,ali veruj mi da cu dam sve od sebe da budem poslednja.
+Znam da ces uvek biti uz mene kad mi je najteze i kad je ceo svet protiv nas, mi smo protiv celog sveta. Uvek me razumes i uvek si moja podrska i za to sam ti beskrajno zahvalan.
+Bez prestanka te pozelim pored sebe i svaki dan razmisljam i zamisljam dan kad cemo se videti i ne mogu da docekam taj momenat. Toliko si daleko da me boli ali izdrzacu sav bol na svetu za tebe.Ja te cuvam i volim tiho iz daleka i jedva cekam dan kad cemo pobediti ovu daljinu i biti zajedno vecno. Do tad, nek te andjeli cuvaju dok te ja ne uzmem u svoje ruke.
+Volim te Djela.
+    </p>
+
+    <button onclick="backToPresents()">← Back to presents</button>
+
+  </div>
+</div>
+
+
+
+
+  <script src="script.js"></script>
+  <div id="floating-hearts"></div>
+
+</body>
+</html>
